@@ -43,7 +43,7 @@
   "dependencies": {
     "@blockly/field-multilineinput": "^13.5.0",
     "@traqula/parser-sparql-1-2": "1.4.0",
-    "@traqula/rules-sparql-1-1": "1.4.0",
+    "@traqula/rules-sparql-1-1": "1.5.0",
     "@traqula/rules-sparql-1-2": "1.4.0",
     "blockly": "^13.5.0"
   },
