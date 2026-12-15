@@ -11,7 +11,7 @@
     "webpack-cli": "^7.3.3"
   },
   "dependencies": {
-    "blockly": "^13.5.0",
+    "blockly": "^13.5.1",
     "sparql-blockly": "file:../../package"
   }
 }
